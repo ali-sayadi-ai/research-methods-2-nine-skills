@@ -13,3 +13,9 @@
 | ۷ | [نتایج](skills/paper-results) | [مهارت](skills/paper-results/SKILL.md) · [آزمون](skills/paper-results/TEST.md) |
 | ۸ | [جمع‌بندی و نتیجه‌گیری](skills/paper-conclusion) | [مهارت](skills/paper-conclusion/SKILL.md) · [آزمون](skills/paper-conclusion/TEST.md) |
 | ۹ | [ضمائم](skills/paper-appendices) | [مهارت](skills/paper-appendices/SKILL.md) · [آزمون](skills/paper-appendices/TEST.md) |
+
+**مقاله‌نویسی   |   دی ۱۴۰۵   |   بخش ۲ از ۴**
+
+### یک مهارت اصلی برای نوشتن و بازبینی مقاله بسازید
+
+[مهارت اصلی](skills/paper-writing) · [راهنمای اجرا](skills/paper-writing/GUIDE.md) · [گزارش اجرای آزمایشی](skills/paper-writing/RUN-REPORT.md)
